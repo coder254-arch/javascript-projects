@@ -1,0 +1,158 @@
+:root{
+    background-color: black;
+    box-sizing: content-box;
+}
+.container{
+    background-color: rgba(20, 20, 20, 0.726);
+    width: 45rem;
+    height: 580px;
+    margin: 0px 300px;
+    border: solid 2px black;
+    border-collapse: collapse;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: space-between;
+}
+.main-image-1{
+    background-color: white;
+    width: 290px;
+    height: 580px;
+    position: absolute;
+}
+.image-1{
+    width: 290px;
+    height: 580px;
+}
+.main-image-2{
+    background-color: rgba(7, 7, 7, 0.692);
+    width: 288px;
+    height: 90px;
+    margin: -450px 1px;
+    z-index: 3;
+    position: absolute;
+}
+.image-2{
+    width: 90px;
+    height: 80px;
+    margin: 6px 60px;
+}
+.logo-text{
+    color: white;
+    font-family: 'Pacifico',Arial, Helvetica, sans-serif;
+    margin: -80px 150px;
+    font-size: 35px;
+}
+.form-container{
+    width:720px;
+    height: 590px;
+    margin-left: 100px;
+    background-color: lightblue;
+}
+.heading{
+    width: 450px;
+    height: 130px;
+    margin: 70px 220px;
+}
+.one,.two,.three{
+    line-height: 5px;
+}
+.one,.two,.three,.four{
+    font-weight: bold;
+    font-size: 16px;
+}
+.form{
+    width: 530px;
+    height: 200px;
+    margin: -90px 190px;
+    background-color: white;
+    box-shadow: -6px -5px 5px 5px white;
+}
+.form-title{
+    font-weight: bold;
+    font-size: 17px;
+    margin: 5px 30px;
+}
+label[for^='first-name']{
+    margin: 0px 30px;
+    font-style: italic;
+}
+#first-name{
+    margin: 0px 30px;
+    border: solid 1px lightgray;
+    outline: none;
+}
+#first-name:focus{
+    border: solid lightblue 2px;
+}
+label[for^='last-name']{
+    margin: -20px 60px;
+    position: absolute;
+    font-style: italic;
+}
+#last-name{
+    margin: -20px 294px;
+    position: absolute;
+    border: solid 1px lightgray;
+    outline: none;
+}
+#last-name:focus{
+    border: solid 2px lightblue;
+}
+label[for^='email']{
+    font-style: italic;
+    margin: 0px 30px;
+}
+#email{
+    margin: 0px 30px;
+    border: solid 1px lightgray;
+}
+label[for^='number']{
+    margin: -20px 58px;
+    font-style: italic;
+    position: absolute;
+}
+#number{
+    margin: -20px 294px;
+    position: absolute;
+    border: solid 1px lightgray;
+}
+label[for^='password']{
+    font-style: italic;
+    margin: 0px 30px;
+}
+#password{
+    margin: 0px 30px;
+    border: solid 1px lightgray; 
+}
+#password:invalid{
+    border: solid 1px red;
+}
+label[for^='confirm']{
+    margin: -20px 60px;
+    position: absolute;
+    font-style: italic;
+}
+#confirm{
+    margin: -22px 294px;
+    border: solid 1px lightgray;
+    position: absolute;
+}
+#confirm{
+    border: solid red 1px;
+}
+.btn{
+    margin: 55px 30px;
+    background-color: #596D48;
+    color: white;
+    width: 160px;
+    height: 40px;
+    border-radius: 10px;
+}
+.footer{
+    font-style: italic;
+    margin: -30px 30px;
+}
+a{
+    color: green;
+}
